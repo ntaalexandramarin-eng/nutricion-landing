@@ -4,3 +4,18 @@ CREATE TABLE IF NOT EXISTS pagos (id TEXT PRIMARY KEY, creado TEXT NOT NULL DEFA
 CREATE TABLE IF NOT EXISTS avisos (id INTEGER PRIMARY KEY AUTOINCREMENT, creado TEXT NOT NULL DEFAULT (datetime('now')), tipo TEXT NOT NULL, datos TEXT NOT NULL, enviado INTEGER NOT NULL DEFAULT 0, intentos INTEGER NOT NULL DEFAULT 0);
 CREATE INDEX IF NOT EXISTS idx_leads_email ON leads(email, creado);
 CREATE INDEX IF NOT EXISTS idx_avisos_pend ON avisos(enviado, intentos);
+
+-- Fichas de paciente recibidas por el formulario. Al incorporarlas en el panel se borra la columna datos.
+CREATE TABLE IF NOT EXISTS fichas (
+  id TEXT PRIMARY KEY,
+  creado TEXT NOT NULL DEFAULT (datetime('now')),
+  nombre TEXT NOT NULL,
+  rut TEXT,
+  email TEXT NOT NULL,
+  telefono TEXT,
+  datos TEXT,
+  estado TEXT NOT NULL DEFAULT 'pendiente',
+  paciente_uid TEXT,
+  importado TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_fichas_estado ON fichas (estado, creado);

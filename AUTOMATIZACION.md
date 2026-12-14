@@ -45,3 +45,11 @@ Estado al 14-12-2026: la base de datos `nutricion-db` está creada en Cloudflare
 
 ## Fase 2
 Crear la tarjeta del paciente en Trello al pagar, correo de bienvenida al paciente, recordatorio de control y encuesta para pedir testimonios (con autorización).
+
+## Ficha de ingreso por bloques
+
+- Página: `/ficha` (no aparece en el buscador ni en el menú; envía el enlace a cada paciente).
+- `POST /api/ficha` valida las respuestas contra `public/ficha-campos.js`, las convierte al formato del Panel de Pacientes y las guarda en la tabla `fichas` de D1. No hay ruta pública para leerlas.
+- El Panel de Pacientes (artefacto de claude.ai) las lee con el conector «Cloudflare Developer Platform», en la sección «Formularios». Al incorporarlas borra las respuestas de D1.
+- Si el paciente no tiene ficha de ingreso, quedan como borrador. Si ya la tiene, se guardan aparte y la ficha no cambia.
+- Pendiente: revisión legal del consentimiento (datos de salud, Ley 21.719; la base está en Estados Unidos).

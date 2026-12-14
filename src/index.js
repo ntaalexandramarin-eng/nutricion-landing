@@ -1,10 +1,12 @@
 // Worker de automatización de la landing.
-// Rutas: POST /api/lead · POST /api/checkout · POST /api/webhooks/mercadopago · GET /api/health
+// Rutas: POST /api/lead · POST /api/ficha · POST /api/checkout · POST /api/webhooks/mercadopago · GET /api/health
 // Cron: reintenta avisos pendientes y marca interesados sin pago para seguimiento.
 //
 // Secretos (panel de Cloudflare → Settings → Variables and Secrets):
 //   MP_ACCESS_TOKEN, MP_WEBHOOK_SECRET   Mercado Pago
 //   NOTIFY_URL, NOTIFY_TOKEN             Google Apps Script (correo + planilla)
+
+import { leerRespuestas, aPanel, listaRespuestas } from "./ficha.js";
 
 const PLANES = {
   consulta: { titulo: "Consulta nutricional", precio: "PRECIO_CONSULTA" },
@@ -22,10 +24,11 @@ export default {
     try {
       if (ruta === "/api/health") return json({ ok: true, pagos: Boolean(env.MP_ACCESS_TOKEN), avisos: Boolean(env.NOTIFY_URL) });
       if (ruta === "/api/webhooks/mercadopago" && request.method === "POST") return await webhookMercadoPago(request, env, ctx);
-      if (request.method === "POST" && (ruta === "/api/lead" || ruta === "/api/checkout")) {
+      if (request.method === "POST" && (ruta === "/api/lead" || ruta === "/api/checkout" || ruta === "/api/ficha")) {
         // Solo se aceptan envíos hechos desde la propia página
         if (request.headers.get("origin") !== url.origin) return json({ error: "origen_no_permitido" }, 403);
-        const body = await leerJson(request);
+        const body = await leerJson(request, ruta === "/api/ficha" ? 40000 : 5000);
+        if (body && ruta === "/api/ficha") return await crearFicha(body, env, ctx);
         if (!body) return json({ error: "datos_invalidos" }, 400);
         return ruta === "/api/lead" ? await crearLead(body, env, ctx) : await crearPago(body, url.origin, env);
       }
@@ -42,9 +45,9 @@ export default {
   },
 };
 
-async function leerJson(request) {
+async function leerJson(request, maximo) {
   const texto = await request.text();
-  if (texto.length > 5000) return null;
+  if (texto.length > maximo) return null;
   try {
     const data = JSON.parse(texto);
     return data && typeof data === "object" ? data : null;
@@ -82,6 +85,27 @@ async function crearLead(body, env, ctx) {
     nombre: lead.nombre, email: lead.email, telefono: lead.telefono, objetivo: lead.objetivo, modalidad: lead.modalidad,
   });
   return json({ ok: true, ref: lead.id });
+}
+
+// Ficha de paciente: queda en la base hasta que se incorpora desde el Panel de Pacientes.
+// No hay ninguna ruta pública para leerla.
+async function crearFicha(body, env, ctx) {
+  if (body.sitio_web) return json({ ok: true });
+  const r = leerRespuestas(body);
+  r.email = r.email.toLowerCase();
+  if (!r.nombre || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(r.email) || !r.telefono || !r.fecha_nac || !r.motivo || body.consentimiento !== true) {
+    return json({ error: "faltan_datos" }, 400);
+  }
+  const reciente = await env.DB.prepare("SELECT COUNT(*) AS n FROM fichas WHERE email = ? AND creado > datetime('now','-24 hours')").bind(r.email).first();
+  if (reciente && reciente.n >= 3) return json({ error: "demasiados_envios" }, 429);
+
+  const datos = { ...aPanel(r), respuestas: listaRespuestas(r) };
+  await env.DB.prepare("INSERT INTO fichas (id,nombre,rut,email,telefono,datos) VALUES (?,?,?,?,?,?)")
+    .bind(crypto.randomUUID(), r.nombre, r.rut, r.email, r.telefono, JSON.stringify(datos)).run();
+
+  // El aviso no lleva ningún dato de salud
+  await avisar(env, ctx, "ficha_recibida", { nombre: r.nombre, email: r.email, telefono: r.telefono });
+  return json({ ok: true });
 }
 
 async function crearPago(body, origen, env) {

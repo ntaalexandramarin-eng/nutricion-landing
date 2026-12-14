@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ficha de ingreso · Alexandra Marín</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="sec">
+  <div class="wrap narrow ficha">
+    <h1>Tu ficha de ingreso</h1>
+    <p>Respóndela antes de tu primera consulta. Toma unos 10 minutos y puedes avanzar por bloques. Lo que no sepas, déjalo en blanco.</p>
+
+    <form id="ficha" class="form" novalidate>
+      <p class="ficha-paso" id="paso" aria-live="polite"></p>
+      <progress id="avance" max="1" value="0"></progress>
+      <div id="bloques"></div>
+
+      <div id="cierre" hidden>
+        <label class="trampa">No completar<input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label>
+        <label class="ficha-op"><input type="checkbox" id="consentimiento"> Autorizo de forma expresa que Alexandra Marín use estos datos, incluidos los de salud, solo para mi atención nutricional, según la <a href="/privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</label>
+      </div>
+
+      <p class="ficha-estado" id="estado" role="alert"></p>
+      <div class="ficha-nav">
+        <button type="button" class="btn" id="atras">Atrás</button>
+        <button type="button" class="btn" id="siguiente">Siguiente</button>
+        <button type="submit" class="btn" id="enviar" hidden>Enviar mi ficha</button>
+      </div>
+    </form>
+  </div>
+</main>
+<script type="module" src="ficha.js"></script>
+</body>
+</html>
