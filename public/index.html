@@ -18,7 +18,7 @@
       <a href="#casos">Resultados</a>
       <a href="#planes">Planes y precios</a>
       <a href="#preguntas">Preguntas</a>
-      <a data-link="formulario" class="btn btn-sm" target="_blank" rel="noopener" href="#planes">Evaluar mi caso</a>
+      <a class="btn btn-sm" href="#evaluacion">Evaluar mi caso</a>
     </nav>
   </div>
 </header>
@@ -31,7 +31,7 @@
       <h1>Come según cómo <mark>entrenas</mark>, digieres y vives.</h1>
       <p class="lead">Plan de alimentación personalizado para recomposición corporal, rendimiento y salud digestiva. Sin dietas extremas y con seguimiento entre controles.</p>
       <div class="cta-row">
-        <a data-link="formulario" class="btn btn-lg" target="_blank" rel="noopener" href="#planes">Evaluar mi caso</a>
+        <a class="btn btn-lg" href="#evaluacion">Evaluar mi caso</a>
         <a href="#planes" class="link-cta">Ver planes y precios</a>
       </div>
       <p class="micro">El formulario toma pocos minutos. Con tus respuestas vemos qué plan te sirve antes de que pagues.</p>
@@ -76,7 +76,7 @@
         <span class="tagline">Salud digestiva</span>
       </li>
     </ul>
-    <p class="after"><a data-link="formulario" class="btn" target="_blank" rel="noopener" href="#planes">Cuéntame tu caso</a></p>
+    <p class="after"><a class="btn" href="#evaluacion">Cuéntame tu caso</a></p>
   </div>
 </section>
 
@@ -117,6 +117,26 @@
   </div>
 </section>
 
+<section id="evaluacion" class="sec tint">
+  <div class="wrap narrow">
+    <h2>Evalúa tu caso</h2>
+    <p class="sub">Con estas respuestas veo qué plan te sirve. No escribas diagnósticos ni exámenes aquí: eso lo conversamos en la consulta.</p>
+    <form id="form-lead" class="form" novalidate>
+      <label for="f-nombre">Nombre<input id="f-nombre" name="nombre" autocomplete="name" required maxlength="80"></label>
+      <label for="f-email">Correo<input id="f-email" name="email" type="email" autocomplete="email" required maxlength="120"></label>
+      <label for="f-telefono">WhatsApp<input id="f-telefono" name="telefono" type="tel" autocomplete="tel" maxlength="30"></label>
+      <label for="f-objetivo">Tu objetivo<select id="f-objetivo" name="objetivo"><option>Recomposición corporal</option><option>Rendimiento deportivo</option><option>Salud digestiva</option><option>Ordenar mis hábitos</option></select></label>
+      <label for="f-entrenamiento">¿Cuánto entrenas?<select id="f-entrenamiento" name="entrenamiento"><option>No entreno todavía</option><option>1 a 2 días por semana</option><option>3 a 4 días por semana</option><option>5 días o más</option></select></label>
+      <label for="f-modalidad">Modalidad<select id="f-modalidad" name="modalidad"><option>Online</option><option>Presencial</option></select></label>
+      <label for="f-mensaje" class="full">¿Algo que quieras contarme? (opcional)<textarea id="f-mensaje" name="mensaje" rows="3" maxlength="600"></textarea></label>
+      <div class="trampa" aria-hidden="true"><label for="f-sitio">No llenar<input id="f-sitio" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
+      <label for="f-consent" class="full check"><input id="f-consent" name="consentimiento" type="checkbox" required> <span>Autorizo el uso de estos datos para contactarme, según la <a href="privacidad.html" target="_blank">política de privacidad</a>.</span></label>
+      <button class="btn btn-lg full" type="submit">Enviar mi evaluación</button>
+      <p id="form-estado" class="full" role="status"></p>
+    </form>
+  </div>
+</section>
+
 <section id="planes" class="sec tint">
   <div class="wrap">
     <h2>Planes y precios</h2>
@@ -148,6 +168,7 @@
         <a data-pay="mensual" class="btn btn-ghost" target="_blank" rel="noopener" href="#planes">Pagar 1 mes</a>
       </article>
     </div>
+    <p id="pago-estado" class="secure" role="status"></p>
     <p class="secure">Pago en pasarela externa. Esta página no guarda los datos de tu tarjeta. Después de pagar, <a href="#agenda">agenda tu hora</a>.</p>
   </div>
 </section>
@@ -184,7 +205,7 @@
 <section id="agenda" class="sec">
   <div class="wrap">
     <h2>Agenda tu hora</h2>
-    <p class="sub">Si todavía no completas el <a data-link="formulario" target="_blank" rel="noopener" href="#planes">formulario</a>, hazlo antes para aprovechar mejor tu consulta.</p>
+    <p class="sub">Si todavía no completas el <a href="#evaluacion">formulario</a>, hazlo antes para aprovechar mejor tu consulta.</p>
     <div id="cal" class="cal"></div>
     <p><a data-link="calendario" class="link-cta" target="_blank" rel="noopener" href="#agenda">Abrir el calendario en otra pestaña</a></p>
   </div>
@@ -193,7 +214,7 @@
 <section class="final">
   <div class="wrap">
     <h2>Tu próximo entrenamiento puede tener un plan detrás.</h2>
-    <a data-link="formulario" class="btn btn-light btn-lg" target="_blank" rel="noopener" href="#planes">Evaluar mi caso</a>
+    <a class="btn btn-light btn-lg" href="#evaluacion">Evaluar mi caso</a>
     <p>¿Tienes una duda antes? <a data-link="whatsapp" target="_blank" rel="noopener" href="#preguntas">Escríbeme por WhatsApp</a></p>
   </div>
 </section>
@@ -209,7 +230,7 @@
 
 <div class="dock">
   <a data-link="whatsapp" class="dock-wa" target="_blank" rel="noopener" href="#preguntas">WhatsApp</a>
-  <a data-link="formulario" class="btn" target="_blank" rel="noopener" href="#planes">Evaluar mi caso</a>
+  <a class="btn" href="#evaluacion">Evaluar mi caso</a>
 </div>
 
 <script src="config.js"></script>
