@@ -112,7 +112,9 @@ async function crearPago(body, origen, env) {
   const plan = PLANES[body.plan];
   if (!plan) return json({ error: "plan_invalido" }, 400);
   // El precio siempre sale del servidor, nunca del navegador
-  const monto = Number(env[plan.precio]);
+  const hoy = new Date().toLocaleDateString("en-CA", { timeZone: "America/Santiago" });
+  const enPromo = env.PROMO_HASTA && hoy <= env.PROMO_HASTA && env[`${plan.precio}_PROMO`];
+  const monto = Number(enPromo || env[plan.precio]);
   if (!env.MP_ACCESS_TOKEN || !Number.isInteger(monto) || monto <= 0) return json({ error: "pagos_no_configurados" }, 503);
 
   const id = crypto.randomUUID();

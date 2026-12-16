@@ -15,7 +15,7 @@
   <div class="wrap nav-in">
     <a href="#inicio" class="logo">Alexandra Marín<span>Nutrición deportiva y funcional</span></a>
     <nav aria-label="Principal">
-      <a href="#casos">Resultados</a>
+      <a href="#casos" hidden>Resultados</a>
       <a href="#planes">Planes y precios</a>
       <a href="#preguntas">Preguntas</a>
       <a class="btn btn-sm" href="#evaluacion">Evaluar mi caso</a>
@@ -80,7 +80,7 @@
   </div>
 </section>
 
-<section id="casos" class="sec dark">
+<section id="casos" class="sec dark" hidden>
   <div class="wrap">
     <h2>Lo que lograron quienes ya pasaron por aquí</h2>
     <p class="sub">Cada resultado depende del punto de partida y de la adherencia al plan.</p>
@@ -109,10 +109,10 @@
   <div class="wrap">
     <h2>De hoy a tu pauta en 4 pasos</h2>
     <ol class="steps">
-      <li><h3>Completas el formulario</h3><p>Tu objetivo, tu salud y tu entrenamiento. Así llego preparada.</p></li>
-      <li><h3>Eliges plan y pagas</h3><p>Pago en línea en una pasarela segura.</p></li>
-      <li><h3>Agendas tu hora</h3><p>Escoges día y hora en el calendario.</p></li>
-      <li><h3>Recibes tu pauta</h3><p>En [X días] tras la consulta, y la ajustamos en cada control.</p></li>
+      <li><h3>Completas el formulario</h3><p>Tu objetivo y tu entrenamiento. Así llego preparada.</p></li>
+      <li><h3>Agendas tu hora</h3><p>En el calendario o por WhatsApp.</p></li>
+      <li><h3>Confirmas con el pago</h3><p>Dentro de las 2 horas posteriores a la reserva.</p></li>
+      <li><h3>Recibes tu pauta</h3><p>De 3 a 4 días hábiles después, con gráficos e informe antropométrico.</p></li>
     </ol>
   </div>
 </section>
@@ -140,28 +140,40 @@
 <section id="planes" class="sec tint">
   <div class="wrap">
     <h2>Planes y precios</h2>
-    <p class="sub">La recomposición corporal necesita tiempo y ajustes. Por eso el plan de 3 meses es el que recomiendo.</p>
+    <p class="sub">Comienza con tu control de ingreso. Después puedes volver a controles sueltos o seguir con el plan de 3 meses.</p>
+    <p class="promo" data-promo hidden>🎁 Promo Navidad, válida hasta el 31 de diciembre. También puedes regalar una consulta o un plan.</p>
     <div class="plans two">
       <article class="plan">
-        <h3>Consulta única</h3>
-        <p class="for">Para ordenar tu alimentación y partir.</p>
-        <p class="price">$45.000</p>
-        <p class="per">pago único</p>
-        <ul><li>Evaluación y anamnesis</li><li>Antropometría</li><li>Pauta personalizada</li></ul>
-        <a data-pay="consulta" class="btn btn-ghost" target="_blank" rel="noopener" href="#planes">Pagar consulta</a>
+        <h3>Control de ingreso</h3>
+        <p class="for">Presencial, clínico o deportivo. El punto de partida.</p>
+        <p class="price" data-regular>$45.000</p>
+        <p class="price" data-promo hidden>$36.000</p>
+        <p class="per" data-regular>pago único</p>
+        <p class="per" data-promo hidden>valor regular $45.000</p>
+        <ul><li>Evaluación nutricional completa e historia clínica</li><li>Composición corporal y antropometría</li><li>Objetivos, pauta e informe en 3 a 4 días hábiles</li></ul>
+        <a data-pay="consulta" class="btn btn-ghost" target="_blank" rel="noopener" href="#planes">Pagar ingreso</a>
       </article>
       <article class="plan best">
         <p class="badge">Recomendado</p>
-        <h3>Proceso 3 meses</h3>
-        <p class="for">Para ver y sostener cambios en tu composición.</p>
+        <h3>Plan 3 meses</h3>
+        <p class="for">Proceso completo, con seguimiento continuo online y presencial.</p>
         <p class="price">$95.000</p>
-        <p class="per">equivale a $31.667 al mes</p>
-        <ul><li>Consulta inicial y 3 controles</li><li>Antropometría en cada control</li><li>Pauta ajustada según tu avance</li><li>Dudas por WhatsApp entre controles</li></ul>
+        <p class="per">hasta 2 cuotas</p>
+        <ul><li data-promo hidden><strong>1 mes adicional de regalo</strong></li><li>Evaluación antropométrica cada mes</li><li>Material complementario y educación</li><li>Dudas por WhatsApp durante todo el proceso</li></ul>
         <a data-pay="trimestral" class="btn" target="_blank" rel="noopener" href="#planes">Empezar mis 3 meses</a>
       </article>
     </div>
+    <div class="extras">
+      <h3>Otros servicios</h3>
+      <ul>
+        <li><span><strong>Control de seguimiento</strong> Presencial, para pacientes en proceso</span><b><span data-regular>$35.000</span><span data-promo hidden>$30.000 <small>regular $35.000</small></span></b></li>
+        <li><span><strong>Control online</strong> Clínico, sin antropometría, con seguimiento por fotografías</span><b>$30.000</b></li>
+        <li><span><strong>Evaluación antropométrica</strong> Solo presencial, sin consulta nutricional completa</span><b>$25.000</b></li>
+      </ul>
+      <p>Para reservar estos servicios, <a data-link="whatsapp" target="_blank" rel="noopener" href="#preguntas">escríbeme por WhatsApp</a>.</p>
+    </div>
     <p id="pago-estado" class="secure" role="status"></p>
-    <p class="secure">Pago en pasarela externa. Esta página no guarda los datos de tu tarjeta. Después de pagar, <a href="#agenda">agenda tu hora</a>.</p>
+    <p class="secure">Pago en pasarela externa. Esta página no guarda los datos de tu tarjeta. La hora se confirma con el pago dentro de las 2 horas posteriores a la <a href="#agenda">reserva</a>.</p>
   </div>
 </section>
 
@@ -175,9 +187,9 @@
       <p>Nutricionista deportiva y funcional. Acompaño a personas que entrenan, que buscan mejorar su composición corporal o que necesitan ordenar su digestión, con un enfoque basado en evidencia y adaptado a su vida real.</p>
       <p>Trabajo con metas medibles y con una alimentación que puedas sostener: sumamos estrategia y educación, sin prohibiciones innecesarias.</p>
       <ul class="creds">
-        <li>[Título profesional · Universidad]</li>
-        <li>[Especialización en nutrición deportiva]</li>
-        <li>[Certificación ISAK u otra]</li>
+        <li>Nutricionista · Universidad del Desarrollo</li>
+        <li>Certificación ISAK I en Antropometría</li>
+        <li>Concepción, Chile · atención presencial y online</li>
       </ul>
     </div>
   </div>
@@ -188,9 +200,10 @@
     <h2>Antes de decidir</h2>
     <details open><summary>¿Me vas a prohibir comidas?</summary><p>No trabajo con prohibiciones por defecto. La pauta se arma con tus gustos, horarios y presupuesto. Solo se retiran alimentos de forma temporal cuando hay un motivo clínico.</p></details>
     <details><summary>¿Necesito entrenar para atenderme?</summary><p>No. Puedes venir por composición corporal, salud digestiva o para ordenar tus hábitos.</p></details>
-    <details><summary>¿Cómo es la consulta online?</summary><p>Por videollamada, desde tu teléfono o computador. [Indica cómo se toman las mediciones en modalidad online.]</p></details>
-    <details><summary>¿Puedo pedir reembolso a mi isapre o seguro?</summary><p>[Confirma si entregas boleta y para qué previsiones sirve.]</p></details>
-    <details><summary>¿Qué pasa si no puedo asistir?</summary><p>[Escribe tu política de reagendamiento y devoluciones.]</p></details>
+    <details><summary>¿Cómo es el control online?</summary><p>Es remoto y de enfoque clínico: no incluye evaluación antropométrica. El seguimiento se hace con análisis de fotografías, planificación alimentaria y educación.</p></details>
+    <details><summary>¿Cómo me preparo para la antropometría?</summary><p>Ven con ropa cómoda (short, peto o polera) para medir perímetros, diámetros y pliegues con precisión.</p></details>
+    <details><summary>¿Cómo confirmo mi hora?</summary><p>Con el pago previo (efectivo, transferencia, débito o crédito) dentro de las 2 horas posteriores a la reserva. Si no se recibe en ese plazo, la hora se libera.</p></details>
+    <details><summary>¿Qué pasa si no puedo asistir?</summary><p>Puedes cancelar o reprogramar con al menos 24 horas de anticipación. Con menos de 24 horas no hay devolución, y si no asistes sin avisar se pierde la hora.</p></details>
   </div>
 </section>
 
