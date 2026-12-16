@@ -11,12 +11,11 @@ window.SITE_CONFIG = {
   // Respaldo: links de pago fijos, usados solo si el Worker aún no tiene Mercado Pago configurado
   pagos: {
     consulta: "https://mpago.la/REEMPLAZAR",
-    mensual: "https://mpago.la/REEMPLAZAR",
     trimestral: "https://mpago.la/REEMPLAZAR"
   },
 
   // Contacto
-  whatsapp: "56900000000",           // solo números, con código de país
-  instagram: "https://instagram.com/REEMPLAZAR",
-  email: "contacto@REEMPLAZAR.cl"
+  whatsapp: "56975366611",           // solo números, con código de país
+  instagram: "https://instagram.com/nutri.alemarin",
+  email: "nta.alexandramarin@gmail.com"
 };

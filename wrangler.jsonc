@@ -17,8 +17,8 @@
   // Precios en pesos chilenos, sin puntos. Vacío = ese plan no se cobra todavía.
   // Las claves secretas NO van aquí: se cargan en el panel de Cloudflare.
   "vars": {
-    "PRECIO_CONSULTA": "",
+    "PRECIO_CONSULTA": "45000",
     "PRECIO_MENSUAL": "",
-    "PRECIO_TRIMESTRAL": ""
+    "PRECIO_TRIMESTRAL": "95000"
   }
 }
