@@ -5,7 +5,7 @@
 window.SITE_CONFIG = {
   // Calendario de reservas. Google Calendar (citas): "https://calendar.app.google/XXXX"
   // o Calendly: "https://calendly.com/tu-usuario/primera-consulta"
-  calendarioUrl: "https://calendly.com/REEMPLAZAR",
+  calendarioUrl: "https://calendly.com/nta-alexandramarin/30min",
   calendarioIncrustado: true,
 
   // Respaldo: links de pago fijos, usados solo si el Worker aún no tiene Mercado Pago configurado
