@@ -4,7 +4,7 @@
 export const DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];
 export const COMIDAS = ["Desayuno", "Colación", "Almuerzo", "Colación PM", "Cena", "Colación nocturna"];
 
-const OBJETIVOS = ["Recomposición corporal", "Optimización de masa muscular", "Rendimiento deportivo", "Salud cardiometabólica", "Salud digestiva", "Salud ósea", "Mejora de hábitos alimentarios", "Organización de la alimentación", "Aumento de ingesta proteica", "Mejorar calidad de la alimentación", "Mejorar hidratación", "Educación nutricional", "Alimentación en menopausia", "Otro objetivo"];
+const OBJETIVOS = ["Recomposición corporal", "Optimización de masa muscular", "Rendimiento deportivo", "Salud cardiometabólica", "Salud ósea", "Mejora de hábitos alimentarios", "Organización de la alimentación", "Aumento de ingesta proteica", "Mejorar calidad de la alimentación", "Mejorar hidratación", "Educación nutricional", "Alimentación en menopausia", "Otro objetivo"];
 const ALERGIAS = ["Leche / proteína láctea", "Huevo", "Maní", "Frutos secos", "Mariscos", "Pescado", "Soya", "Trigo / gluten", "Sésamo", "Sulfitos"];
 const INTOLERANCIAS = ["Lactosa", "Gluten (no celíaca)", "Fructosa", "FODMAPs", "Cafeína", "Histamina", "Sorbitol / polioles"];
 const REACCIONES = ["Urticaria", "Picazón / prurito", "Hinchazón / angioedema", "Dificultad respiratoria", "Síntomas gastrointestinales", "Anafilaxia", "Otra"];
