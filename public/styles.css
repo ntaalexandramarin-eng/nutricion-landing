@@ -195,7 +195,7 @@ details p{margin-top:.7em;color:var(--gris)}
 body{font-size:1rem}
 h1,h2{text-transform:uppercase}
 h1{font-size:clamp(2.1rem,4.6vw,3.6rem)}
-h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:12px;padding:0 .18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;padding:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hola{font-family:"Dancing Script",cursive;font-size:2rem;color:var(--morado);line-height:1.2;margin-bottom:.2em}
 .dark .hola{color:var(--verde)}
 .btn{border-radius:999px}
