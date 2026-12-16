@@ -127,6 +127,8 @@ async function crearPago(body, origen, env) {
     body: JSON.stringify({
       items: [{ title: plan.titulo, quantity: 1, unit_price: monto, currency_id: "CLP" }],
       external_reference: id,
+      // El plan de 3 meses admite hasta 2 cuotas
+      ...(body.plan === "trimestral" && { payment_methods: { installments: 2 } }),
       notification_url: `${origen}/api/webhooks/mercadopago?source_news=webhooks`,
       back_urls: {
         success: `${origen}/gracias.html`,
