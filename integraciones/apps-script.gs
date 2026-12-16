@@ -22,6 +22,7 @@ function doPost(e) {
 
   var asuntos = {
     interesado_nuevo: "Nuevo interesado en la web",
+    ficha_recibida: "Nueva ficha de ingreso: revisa tu panel",
     pago_aprobado: "Pago recibido",
     seguimiento_pendiente: "Interesado sin pago: escríbele"
   };
