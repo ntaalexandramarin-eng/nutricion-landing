@@ -236,6 +236,5 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 .plan .regalo ul{flex:none;margin:6px 0 0}
 .plan .regalo li{border:0;padding:.28em 0 .28em 1.5em}
 .plan .regalo li::before{content:"🎁";color:inherit;font-size:.85em}
-.socias{max-width:760px;margin:26px auto 0;text-align:center;background:#fff;border-radius:14px;padding:14px 18px;font-size:.95rem}
 @media (max-width:760px){.plans.two{grid-template-columns:1fr}}.plan.best > .btn{background:var(--lila);color:var(--morado);border-color:var(--morado)}
 .plan.best > .btn:hover{background:var(--noche);color:#fff;border-color:var(--noche)}
