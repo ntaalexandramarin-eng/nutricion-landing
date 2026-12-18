@@ -19,9 +19,6 @@
   "vars": {
     "PRECIO_CONSULTA": "45000",
     "PRECIO_MENSUAL": "",
-    "PRECIO_TRIMESTRAL": "95000",
-    // Promo: se cobra PRECIO_..._PROMO hasta esta fecha (hora de Chile), inclusive
-    "PRECIO_CONSULTA_PROMO": "36000",
-    "PROMO_HASTA": "2026-12-31"
+    "PRECIO_TRIMESTRAL": "105000"
   }
 }

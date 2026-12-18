@@ -9,9 +9,14 @@ window.SITE_CONFIG = {
   calendarioIncrustado: true,
 
   // Respaldo: links de pago fijos, usados solo si el Worker aún no tiene Mercado Pago configurado
+  // Precio fijo en cada link (regular). Si cambias un precio en la página, cámbialo también en Mercado Pago.
   pagos: {
-    consulta: "https://mpago.la/REEMPLAZAR",
-    trimestral: "https://mpago.la/REEMPLAZAR"
+    consulta: "https://mpago.li/2AmARAn",         // Control de ingreso $45.000
+    trimestral: "https://mpago.li/2SCLA8h",       // Plan 3 meses $105.000
+    seguimiento: "https://mpago.la/1f7tTqh",      // Control de seguimiento $35.000
+    ingresoOnline: "https://mpago.la/1ThS8yj",    // Control de ingreso online $35.000
+    controlOnline: "https://mpago.la/1gEcLJ5",    // Control de seguimiento online $25.000
+    antropometria: "https://mpago.la/1LJxqcY"     // Evaluación antropométrica $30.000
   },
 
   // Contacto

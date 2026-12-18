@@ -80,13 +80,6 @@
     cal.textContent = "El calendario de reservas estará disponible pronto.";
   }
 
-  // Promo de Navidad: visible hasta el 31-12-2026, hora de Chile. Misma fecha que PROMO_HASTA en wrangler.jsonc
-  var hoy = new Date().toLocaleDateString("en-CA", { timeZone: "America/Santiago" });
-  if (hoy <= "2026-12-31") {
-    document.querySelectorAll("[data-promo]").forEach(function (e) { e.hidden = false; });
-    document.querySelectorAll("[data-regular]").forEach(function (e) { e.hidden = true; });
-  }
-
   var y = document.getElementById("y");
   if (y) y.textContent = new Date().getFullYear();
 })();
