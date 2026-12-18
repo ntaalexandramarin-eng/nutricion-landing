@@ -218,3 +218,24 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 .como-in .steps{grid-template-columns:1fr 1fr}
 @media (max-width:900px){.hero-in,.como-in,.areas{grid-template-columns:1fr}.creencias{grid-template-columns:1fr 1fr}.areas{max-width:380px;margin-left:auto;margin-right:auto}.hero-foto{max-width:320px}}
 @media (max-width:620px){.creencias,.como-in .steps{grid-template-columns:1fr}}
+/* Planes: regalos y opciones */
+.regalos-chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 auto 34px;max-width:900px}
+.regalos-chips li{background:#fff;border:2px solid var(--lila-2);border-radius:999px;padding:.45em 1.1em;font-weight:600;font-size:.92rem}
+.plans.two{max-width:960px;grid-template-columns:1fr 1.08fr;gap:26px}
+.plan .badge.soft{background:var(--lila-2);color:var(--noche)}
+.plan .opt{border-top:2px solid var(--lila-2);padding:18px 0 6px;margin-top:6px}
+.plan .opt-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.plan .opt-head small{display:block;color:var(--gris);font-size:.85rem;font-weight:400}
+.plan .opt-head b{font-family:var(--display);font-weight:800;font-size:1.7rem;white-space:nowrap}
+.plan .opt ul{flex:none;margin:10px 0 14px}
+.plan .opt .btn,.plan > .btn{display:block}
+.regalo{background:var(--lila);border:2px dashed var(--morado);border-radius:14px;padding:14px 16px;margin:2px 0 18px;font-size:.93rem}
+.regalo > strong{display:block;color:var(--morado);margin-bottom:4px}
+.plan.best .regalo{background:var(--morado);border:0;color:#fff;box-shadow:0 10px 24px #6b2fa04d}
+.plan.best .regalo > strong{color:#fff;font-size:1rem}
+.plan .regalo ul{flex:none;margin:6px 0 0}
+.plan .regalo li{border:0;padding:.28em 0 .28em 1.5em}
+.plan .regalo li::before{content:"🎁";color:inherit;font-size:.85em}
+.socias{max-width:760px;margin:26px auto 0;text-align:center;background:#fff;border-radius:14px;padding:14px 18px;font-size:.95rem}
+@media (max-width:760px){.plans.two{grid-template-columns:1fr}}.plan.best > .btn{background:var(--lila);color:var(--morado);border-color:var(--morado)}
+.plan.best > .btn:hover{background:var(--noche);color:#fff;border-color:var(--noche)}
