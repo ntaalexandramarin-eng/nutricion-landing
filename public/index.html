@@ -140,7 +140,13 @@
   <div class="wrap">
     <h2>Elige tu plan y <mark>llévate regalos</mark></h2>
     <p class="sub">Todos los planes incluyen pauta 100% personalizada y acompañamiento real por WhatsApp. Los regalos vienen incluidos, sin costo extra.</p>
-    <ul class="regalos-chips" aria-label="Regalos incluidos en los planes">
+    <div class="ruta" id="ruta">
+      <h3>Primero, cuéntame: ¿ya te atiendes conmigo?</h3>
+      <div class="ruta-op">
+        <a class="ruta-card" href="#evaluacion"><b>🌱 Soy paciente nuevo</b><span>Voy directo al formulario y luego elijo mi plan.</span></a>
+        <a class="ruta-card" href="control"><b>💜 Soy paciente antiguo</b><span>Voy directo a pagar y agendar mi control, sin formulario.</span></a>
+      </div>
+    </div>    <ul class="regalos-chips" aria-label="Regalos incluidos en los planes">
       <li>🎁 Guía de porciones de intercambio</li>
       <li>🛒 Lista de compras saludable</li>
       <li>💊 Suplementación personalizada</li>
@@ -246,12 +252,15 @@
 <section id="agenda" class="sec">
   <div class="wrap">
     <h2>Agenda tu hora</h2>
-    <p class="sub">Si todavía no completas el <a href="#evaluacion">formulario</a>, hazlo antes para aprovechar mejor tu consulta.</p>
+    <p class="sub">Reserva después de pagar. Esto es lo que sigue según tu caso:</p>
+    <div class="ruta-op ruta-agenda">
+      <a class="ruta-card" href="#evaluacion"><b>🌱 Paciente nuevo</b><span>Completa el formulario antes de tu consulta. Después de reservar, también llenas tu <a href="ficha">ficha de ingreso</a> (unos 10 minutos).</span></a>
+      <a class="ruta-card" href="#cal"><b>💜 Paciente antiguo</b><span>No necesitas llenar nada: reserva tu control aquí abajo. <a href="control">Ver mi ruta de control</a>.</span></a>
+    </div>
     <div id="cal" class="cal"></div>
     <p><a data-link="calendario" class="link-cta" target="_blank" rel="noopener" href="#agenda">Abrir el calendario en otra pestaña</a></p>
   </div>
 </section>
-
 <section id="preguntas" class="sec tint">
   <div class="wrap narrow">
     <h2>Antes de decidir</h2>

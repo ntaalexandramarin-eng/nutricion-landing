@@ -282,3 +282,14 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 .control .pasos h2{font-size:1.35rem;margin:0 0 8px}
 .control .plans.mini{justify-content:flex-start;gap:16px}
 .control .plan.svc{max-width:none}
+/* Ruta: paciente nuevo o antiguo */
+.ruta{max-width:860px;margin:0 auto 30px;text-align:center}
+.ruta h3{font-size:1.25rem;margin-bottom:14px}
+.ruta-op{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:860px;margin:0 auto}
+.ruta-card{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:3px solid var(--lila-2);border-radius:18px;padding:18px 20px;text-decoration:none;color:var(--texto);box-shadow:0 10px 24px #6b2fa014;transition:border-color .15s,transform .15s}
+.ruta-card:hover,.ruta-card:focus-visible{border-color:var(--morado);transform:translateY(-2px)}
+.ruta-card b{font-family:var(--display);font-size:1.15rem;color:var(--morado)}
+.ruta-card span{font-size:.93rem;color:var(--gris)}
+.ruta-card span a{font-weight:700}
+.ruta-agenda{margin:0 auto 26px}
+@media (max-width:760px){.ruta-op{grid-template-columns:1fr}}
