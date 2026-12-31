@@ -63,7 +63,7 @@ export const BLOQUES = [
   { id: "suplementos", titulo: "Suplementos", intro: "Marca lo que consumes hoy, aunque sea de forma ocasional.", campos: [
     { id: "sin_suplementos", label: "No consumo suplementos", tipo: "check" },
     { id: "suplementos", label: "Suplementos que consumes", tipo: "multi", opciones: SUPLEMENTOS },
-    { id: "supl_otro", label: "Otro:", tipo: "text", max: 150 },
+    { id: "supl_otro", label: "Otro:", panel: "Otro suplemento", tipo: "text", max: 150 },
     { id: "supl_detalle", label: "Marca, dosis y cuándo los tomas (si lo sabes)", tipo: "textarea", max: 500 },
   ] },
   { id: "alergias", titulo: "Alergias e intolerancias", campos: [
@@ -90,7 +90,7 @@ export const BLOQUES = [
     { id: "fatiga", label: "Fatiga durante el día", tipo: "select", opciones: ["Nunca", "Ocasional", "Frecuente", "Diaria"] },
     { id: "estres", label: "Tu nivel de estrés diario (1 muy bajo, 10 muy alto)", tipo: "select", opciones: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"] },
     { id: "estres_estr", label: "Estrategias que usas para manejarlo", tipo: "multi", opciones: ESTRES_ESTR },
-    { id: "estres_otro", label: "Otro:", tipo: "text", max: 150 },
+    { id: "estres_otro", label: "Otro:", panel: "Otra estrategia para manejar el estrés", tipo: "text", max: 150 },
   ] },
   { id: "digestion", titulo: "Salud digestiva", intro: "Mira la imagen y elige el tipo que más se parece a tu deposición habitual.", imagen: { src: "img/bristol.webp", alt: "Escala de Bristol: siete tipos de deposición, del tipo 1 (trozos duros separados) al tipo 7 (líquida)" }, campos: [
     { id: "bristol", label: "Tu deposición habitual (escala de Bristol)", tipo: "select", opciones: BRISTOL },

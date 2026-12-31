@@ -102,7 +102,7 @@ export function listaRespuestas(r) {
       if (!v || (Array.isArray(v) && !v.length)) continue;
       const nombres = new Map(opcionesDe(c).map((o) => [valor(o), texto(o)]));
       const a = v === true ? "Sí" : (Array.isArray(v) ? v.map((x) => nombres.get(x) || x).join(", ") : nombres.get(v) || v);
-      salida.push({ q: c.label, a, destino: bloque.titulo, aplicado: true });
+      salida.push({ q: c.panel || c.label, a, destino: bloque.titulo, aplicado: true });
     }
   }
   return salida;
