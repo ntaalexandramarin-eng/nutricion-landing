@@ -292,4 +292,6 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 .ruta-card span{font-size:.93rem;color:var(--gris)}
 .ruta-card span a{font-weight:700}
 .ruta-agenda{margin:0 auto 26px}
-@media (max-width:760px){.ruta-op{grid-template-columns:1fr}}
+@media (max-width:760px){.ruta-op{grid-template-columns:1fr}}.control .plan-hero{padding:34px 24px}
+.control .plan-hero .hero-cols{grid-template-columns:1fr;gap:22px}
+.control .ctl-title{text-align:left;margin:34px 0 22px;font-size:1.2rem}
