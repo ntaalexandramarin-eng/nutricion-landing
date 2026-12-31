@@ -43,7 +43,11 @@ function control(c) {
 const secciones = BLOQUES.map((b) => {
   const s = nodo("section", { hidden: true }, nodo("h2", { textContent: b.titulo }));
   if (b.intro) s.append(nodo("p", { textContent: b.intro }));
-  if (b.imagen) s.append(nodo("img", { className: "ficha-img", src: b.imagen.src, alt: b.imagen.alt, loading: "lazy" }));
+  if (b.imagen) {
+    s.append(nodo("a", { href: b.imagen.src, target: "_blank", rel: "noopener", title: "Ver más grande" },
+      nodo("img", { className: "ficha-img", src: b.imagen.src, alt: b.imagen.alt, loading: "lazy" })));
+    s.append(nodo("p", { className: "ficha-nota", textContent: "Toca la imagen para verla más grande." }));
+  }
   s.append(...b.campos.map(control));
   return s;
 });
