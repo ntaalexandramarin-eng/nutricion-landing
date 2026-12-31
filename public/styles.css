@@ -295,3 +295,6 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 @media (max-width:760px){.ruta-op{grid-template-columns:1fr}}.control .plan-hero{padding:34px 24px}
 .control .plan-hero .hero-cols{grid-template-columns:1fr;gap:22px}
 .control .ctl-title{text-align:left;margin:34px 0 22px;font-size:1.2rem}
+/* Evita el modo oscuro forzado de navegadores (p. ej. el de WhatsApp) */
+html{color-scheme:only light}
+@media (prefers-color-scheme:dark){html,body{background:#fff;color:var(--texto)}}
