@@ -117,6 +117,7 @@ form.addEventListener("submit", async (e) => {
   try {
     const res = await fetch("/api/ficha", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(datos) });
     if (!res.ok) throw new Error(String(res.status));
+    try { localStorage.setItem("paciente", "1"); } catch (e) {}
     form.replaceChildren(nodo("h2", { textContent: "Recibí tu ficha" }), nodo("p", { textContent: "La revisaré antes de tu consulta. Ya puedes cerrar esta página." }));
   } catch (err) {
     $("enviar").disabled = false;

@@ -80,6 +80,20 @@
     cal.textContent = "El calendario de reservas estará disponible pronto.";
   }
 
+  // Paciente que vuelve: el navegador recuerda (solo un "sí") que ya completó la ficha o entró a su control
+  try {
+    if (localStorage.getItem("paciente") === "1" && document.getElementById("inicio")) {
+      var aviso2 = document.createElement("div");
+      aviso2.className = "volver";
+      aviso2.appendChild(document.createTextNode("¿Vienes a tu control de seguimiento?"));
+      var ir = document.createElement("a");
+      ir.href = "control";
+      ir.textContent = "Ir directo a mi control";
+      aviso2.appendChild(ir);
+      document.body.insertBefore(aviso2, document.body.firstChild);
+    }
+  } catch (e) {}
+
   var y = document.getElementById("y");
   if (y) y.textContent = new Date().getFullYear();
 })();

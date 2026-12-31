@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tu control de seguimiento · Alexandra Marín</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="./" class="logo">Alexandra Marín<span>Nutrición deportiva y funcional</span></a>
+    <nav aria-label="Principal">
+      <a class="btn btn-sm" data-link="whatsapp" target="_blank" rel="noopener" href="#">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main class="sec">
+  <div class="wrap narrow control">
+    <p class="hola">¡Hola de nuevo!</p>
+    <h1>Tu control de seguimiento</h1>
+    <p class="lead">Ya eres paciente, así que <strong>no necesitas llenar la ficha otra vez</strong>. Paga tu control y reserva tu hora: son dos pasos.</p>
+
+    <ol class="pasos">
+      <li>
+        <h2>Elige y paga tu control</h2>
+        <div class="plans mini">
+          <article class="plan svc">
+            <p class="badge soft">Presencial</p>
+            <h3>Control de seguimiento</h3>
+            <p class="price">$35.000</p>
+            <ul><li>Revisión de tu avance y de tus objetivos</li><li>Ajustes a tu pauta alimentaria</li><li>Dudas por WhatsApp durante el mes</li><li><strong>Material complementario</strong> según tu proceso</li></ul>
+            <a data-pay="seguimiento" class="btn" target="_blank" rel="noopener" href="#pago-estado">Pagar control presencial</a>
+          </article>
+          <article class="plan svc">
+            <p class="badge soft">Online</p>
+            <h3>Control de seguimiento online</h3>
+            <p class="price">$25.000</p>
+            <ul><li>Seguimiento con análisis de tus fotografías</li><li>Planificación alimentaria y ajustes</li><li>Educación nutricional</li><li>Dudas por WhatsApp durante el mes</li></ul>
+            <p class="nota-svc">Enfoque clínico: sin antropometría.</p>
+            <a data-pay="controlOnline" class="btn" target="_blank" rel="noopener" href="#pago-estado">Pagar control online</a>
+          </article>
+        </div>
+        <p id="pago-estado" class="secure" role="status"></p>
+      </li>
+      <li>
+        <h2>Reserva tu hora</h2>
+        <p>La hora se confirma con el pago dentro de las 2 horas posteriores a la reserva.</p>
+        <div id="cal" class="cal"></div>
+        <p><a data-link="calendario" class="link-cta" target="_blank" rel="noopener" href="#cal">Abrir el calendario en otra pestaña</a></p>
+      </li>
+    </ol>
+
+    <p><strong>¿Cambió algo importante desde tu última consulta?</strong> Por ejemplo medicamentos, alergias, lesiones o embarazo. <a data-link="whatsapp" target="_blank" rel="noopener" href="#">Avísame por WhatsApp</a> antes de tu control.</p>
+    <p><a href="./">Volver al inicio</a></p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© <span id="y"></span> Alexandra Marín · Nutricionista Deportiva y Funcional</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="main.js"></script>
+<script>try { localStorage.setItem("paciente", "1"); } catch (e) {}</script>
+</body>
+</html>
