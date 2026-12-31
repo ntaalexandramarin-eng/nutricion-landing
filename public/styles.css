@@ -238,3 +238,6 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 .plan .regalo li::before{content:"🎁";color:inherit;font-size:.85em}
 @media (max-width:760px){.plans.two{grid-template-columns:1fr}}.plan.best > .btn{background:var(--lila);color:var(--morado);border-color:var(--morado)}
 .plan.best > .btn:hover{background:var(--noche);color:#fff;border-color:var(--noche)}
+/* Fotos de las áreas */
+.area-img{padding:0;overflow:hidden;border-radius:200px 200px 24px 24px;aspect-ratio:4/5;background:var(--lila)}
+.area-img img{width:100%;max-width:none;height:100%;object-fit:cover;margin:0;display:block}
