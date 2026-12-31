@@ -43,6 +43,7 @@ function control(c) {
 const secciones = BLOQUES.map((b) => {
   const s = nodo("section", { hidden: true }, nodo("h2", { textContent: b.titulo }));
   if (b.intro) s.append(nodo("p", { textContent: b.intro }));
+  if (b.imagen) s.append(nodo("img", { className: "ficha-img", src: b.imagen.src, alt: b.imagen.alt, loading: "lazy" }));
   s.append(...b.campos.map(control));
   return s;
 });

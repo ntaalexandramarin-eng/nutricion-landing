@@ -241,3 +241,5 @@ h1 mark,h2 mark{background:var(--verde);color:var(--noche);border-radius:10px;pa
 /* Fotos de las áreas */
 .area-img{padding:0;overflow:hidden;border-radius:200px 200px 24px 24px;aspect-ratio:4/5;background:var(--lila)}
 .area-img img{width:100%;max-width:none;height:100%;object-fit:cover;margin:0;display:block}
+/* Ficha: imagen de la escala de Bristol */
+.ficha-img{display:block;width:100%;height:auto;border:1px solid var(--lila-2);border-radius:12px;margin:6px 0 18px}
